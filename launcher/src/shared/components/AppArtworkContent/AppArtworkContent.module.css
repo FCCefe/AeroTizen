@@ -46,6 +46,16 @@
   border-radius: inherit;
 }
 
+/* Themes can show full artwork as an inset icon on the card surface. */
+.home > .image:not(.icon) {
+  top: var(--home-artwork-inset, 0px);
+  left: var(--home-artwork-inset, 0px);
+  width: calc(100% - 2 * var(--home-artwork-inset, 0px));
+  height: calc(100% - 2 * var(--home-artwork-inset, 0px));
+  border-radius: var(--home-artwork-radius, inherit);
+  box-shadow: var(--home-artwork-shadow, none);
+}
+
 .icon {
   position: static;
   flex: 0 0 auto;

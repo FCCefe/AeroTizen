@@ -15,8 +15,9 @@
   --selection-offset: var(--home-card-selection-offset, 12px);
 
   border-radius: var(--home-card-radius, 10px);
-  background: var(--app-background, var(--app-placeholder-surface));
+  background: var(--home-card-surface, var(--app-background, var(--app-placeholder-surface)));
   box-shadow: var(--home-card-shadow, none);
+  backdrop-filter: var(--home-card-backdrop, none);
 
   &::after {
     content: "";
@@ -27,6 +28,7 @@
     left: 0;
     border-radius: inherit;
     background: var(--home-card-sheen, none);
+    box-shadow: var(--home-card-rim, none);
     pointer-events: none;
   }
 

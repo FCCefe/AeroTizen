@@ -68,7 +68,6 @@ body[data-theme="glass"] {
   --back-to-top-surface: #30343f;
   --back-to-top-border: #a1a9ba;
   --back-to-top-focus-shadow: 0 0 0 2px var(--bg), 0 0 0 5px var(--focus);
-  --home-card-focus-shadow: 0 0 0 4px var(--bg), 0 0 0 9px var(--focus), 0 18px 40px rgba(0, 0, 0, 0.6);
   --home-card-move-shadow: 0 0 0 4px var(--bg), 0 0 0 9px var(--focus), 0 28px 50px rgba(0, 0, 0, 0.7);
   --home-section-heading-text: rgba(250, 252, 255, 0.85);
   --home-section-heading-shadow: 0 2px 9px rgba(0, 0, 0, 0.42);
@@ -158,6 +157,24 @@ body[data-theme="glass"] {
   --menu-option-text: rgba(243, 246, 255, 0.79);
   --menu-backdrop: rgba(5, 8, 16, 0.53);
   --network-offline: #ff6b6b;
+
+  /* Liquid glass kutucuklar: logo buzlu camin ortasinda */
+  --home-card-radius: 30px;
+  --home-card-backdrop: blur(18px) saturate(170%);
+  --home-card-surface: linear-gradient(160deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.08) 55%, rgba(255, 255, 255, 0.14));
+  --app-placeholder-surface: var(--home-card-surface);
+  --home-card-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+  --home-card-sheen:
+    radial-gradient(120% 60% at 20% 0%, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0) 55%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, 0.08));
+  --home-card-rim:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.24);
+  --home-card-focus-shadow: 0 0 0 3px rgba(255, 255, 255, 0.85), 0 0 26px rgba(220, 235, 255, 0.45), 0 22px 44px rgba(0, 0, 0, 0.4);
+  --home-artwork-inset: 19%;
+  --home-artwork-radius: 22%;
+  --home-artwork-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
 }
 
 /* Solid colours keep their full range. Floating Home text follows luminance. */
